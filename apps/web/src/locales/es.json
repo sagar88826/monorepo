@@ -1,0 +1,65 @@
+{
+  "auth": {
+    "signIn": "Iniciar Sesión",
+    "signUp": "Registrarse",
+    "email": "Correo Electrónico",
+    "password": "Contraseña",
+    "name": "Nombre",
+    "enterEmail": "Ingresa tu correo electrónico",
+    "enterPassword": "Ingresa tu contraseña",
+    "enterName": "Ingresa tu nombre",
+    "signingIn": "Iniciando sesión...",
+    "registering": "Registrando...",
+    "loginFailed": "Error al iniciar sesión",
+    "registerFailed": "Error al registrarse",
+    "logout": "Cerrar Sesión",
+    "welcome": "Bienvenido de vuelta"
+  },
+  "dashboard": {
+    "title": "Panel de Control",
+    "totalUsers": "Total de Usuarios",
+    "totalPosts": "Total de Publicaciones",
+    "activeUsers": "Usuarios Activos",
+    "recentPosts": "Publicaciones Recientes",
+    "viewAll": "Ver Todo",
+    "noPostsYet": "Aún no hay publicaciones",
+    "createFirstPost": "Crea tu primera publicación"
+  },
+  "posts": {
+    "title": "Publicaciones",
+    "create": "Crear Publicación",
+    "edit": "Editar",
+    "delete": "Eliminar",
+    "publish": "Publicar",
+    "draft": "Borrador",
+    "published": "Publicado",
+    "author": "Autor",
+    "createdAt": "Creado el",
+    "updatedAt": "Actualizado el"
+  },
+  "common": {
+    "loading": "Cargando...",
+    "error": "Error",
+    "success": "Éxito",
+    "cancel": "Cancelar",
+    "save": "Guardar",
+    "delete": "Eliminar",
+    "edit": "Editar",
+    "create": "Crear",
+    "update": "Actualizar",
+    "search": "Buscar",
+    "filter": "Filtrar",
+    "sort": "Ordenar",
+    "language": "Idioma",
+    "theme": "Tema",
+    "settings": "Configuración"
+  },
+  "navigation": {
+    "home": "Inicio",
+    "dashboard": "Panel",
+    "posts": "Publicaciones",
+    "users": "Usuarios",
+    "settings": "Configuración",
+    "profile": "Perfil"
+  }
+}

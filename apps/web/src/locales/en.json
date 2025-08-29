@@ -1,0 +1,65 @@
+{
+  "auth": {
+    "signIn": "Sign In",
+    "signUp": "Sign Up",
+    "email": "Email",
+    "password": "Password",
+    "name": "Name",
+    "enterEmail": "Enter your email",
+    "enterPassword": "Enter your password",
+    "enterName": "Enter your name",
+    "signingIn": "Signing in...",
+    "registering": "Registering...",
+    "loginFailed": "Login failed",
+    "registerFailed": "Registration failed",
+    "logout": "Logout",
+    "welcome": "Welcome back"
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "totalUsers": "Total Users",
+    "totalPosts": "Total Posts",
+    "activeUsers": "Active Users",
+    "recentPosts": "Recent Posts",
+    "viewAll": "View All",
+    "noPostsYet": "No posts yet",
+    "createFirstPost": "Create your first post"
+  },
+  "posts": {
+    "title": "Posts",
+    "create": "Create Post",
+    "edit": "Edit",
+    "delete": "Delete",
+    "publish": "Publish",
+    "draft": "Draft",
+    "published": "Published",
+    "author": "Author",
+    "createdAt": "Created at",
+    "updatedAt": "Updated at"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success",
+    "cancel": "Cancel",
+    "save": "Save",
+    "delete": "Delete",
+    "edit": "Edit",
+    "create": "Create",
+    "update": "Update",
+    "search": "Search",
+    "filter": "Filter",
+    "sort": "Sort",
+    "language": "Language",
+    "theme": "Theme",
+    "settings": "Settings"
+  },
+  "navigation": {
+    "home": "Home",
+    "dashboard": "Dashboard",
+    "posts": "Posts",
+    "users": "Users",
+    "settings": "Settings",
+    "profile": "Profile"
+  }
+}
